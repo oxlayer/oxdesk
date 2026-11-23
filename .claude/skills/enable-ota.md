@@ -17,7 +17,7 @@ Create a **fine-grained PAT** at
 | Field | Value |
 |---|---|
 | Resource owner | `oxlayer` |
-| Repository access | Only select repositories → `ox-desk` |
+| Repository access | Only select repositories → `oxdesk` |
 | Permissions → Repository | **Contents: Read-only** |
 | Expiration | whatever you are willing to renew |
 
