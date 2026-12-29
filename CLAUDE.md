@@ -121,7 +121,7 @@ the pairing follows the dongle, not the machine. See [`specs/005`](specs/005-inp
    ([`specs/022`](specs/022-two-languages.md)). A new visible string gets
    its translation in the same change, or `check.sh` fails.
 5. **Minimal telemetry that can be turned off; cloud optional; LAN
-   always.** Since 2026-11-07 ox-desk is a product
+   always.** Since 2026-11-07 oxdesk is a product
    ([`specs/017`](specs/017-product.md)): trust comes from each
    machine's key, the server is ours or the user's, and with LAN alone
    everything keeps working. The old trust model is in
